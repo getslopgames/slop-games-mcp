@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.getslopgames/slop-games",
+  "title": "Slop Games",
+  "description": "Publish, price and release indie games on the Slop Games store from your AI coding tool.",
+  "version": "1.0.0",
+  "websiteUrl": "https://getslopgames.com/developer/api",
+  "repository": {
+    "url": "https://github.com/getslopgames/slop-games-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://getslopgames.com/mcp"
+    }
+  ]
+}
